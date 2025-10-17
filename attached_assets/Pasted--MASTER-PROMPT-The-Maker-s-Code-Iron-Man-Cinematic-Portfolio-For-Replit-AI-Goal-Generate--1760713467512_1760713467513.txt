@@ -1,0 +1,172 @@
+⚙️ MASTER PROMPT — “The Maker’s Code: Iron Man Cinematic Portfolio (For Replit AI)”
+
+Goal:
+Generate a futuristic, cinematic portfolio website for Aditya Yadav, a B.Tech CSE (AI) student and aspiring AI engineer, inspired by Tony Stark’s Iron Man HUD.
+The site should visually feel like a sci-fi control interface — glowing neon, holographic panels, motion transitions, and cinematic storytelling.
+
+🎨 Overall Design Concept
+
+Theme: Iron Man Lab Console
+Style: Futuristic • Techy • Glassmorphic • Cinematic
+Primary Colors:
+
+Jet Black #04040A
+
+Neon Cyan #00F0FF
+
+Arc Reactor Blue #009DFF
+
+Metallic Silver #CFD8DC
+
+Stark Red #D32F2F
+Fonts: Orbitron (titles) + Inter or Poppins (body)
+Effects: Glow, flicker, motion reveal, blur, gradient edges
+
+🧩 Website Structure (5 Cinematic Scenes)
+🎞️ Scene 1 — The Arc Reactor (Hero Section)
+
+Full-screen glowing reactor animation or particle background
+
+Animated intro text like movie credits:
+
+Every Algorithm Has an Author.
+I’m Aditya Yadav — teaching AI to see, think, and adapt.
+
+
+Buttons:
+
+View Projects → scroll to Projects
+
+Access Resume → link to resume PDF
+
+Add smooth Framer Motion or CSS animations (fade-in, scale-up).
+
+🧠 Scene 2 — The Blueprint (About)
+
+Split layout with glowing blue photo silhouette on the left and storytelling text on the right.
+
+Text to include:
+
+“I began my AI journey in Lucknow, exploring how code can make machines see.
+My first spark came inside Google Colab — a notebook that learned to recognize faces.
+That notebook became my first mission, proving that intelligence can be built line by line.”
+
+Add a glowing holographic button:
+Open My First Colab Mission
+
+⚙️ Scene 3 — The Workshop (Projects)
+
+Each project appears as a Mission Card, styled like holographic files in Stark’s HUD.
+Use glassmorphism and hover glow effects.
+
+MISSION 01 — Face Recognition Attendance System
+
+Teaching machines to recognize familiar faces — safely and fast.
+
+Tools: Python | OpenCV | face_recognition | Firebase
+
+Impact: Automated real-time attendance tracking with 98% accuracy.
+
+Notebook: Open in Colab
+
+MISSION 02 — Neural Network Lab (Deep Learning Foundations)
+
+Training artificial neurons — one layer at a time.
+
+Stack: Python | NumPy | TensorFlow | Keras | Matplotlib
+
+Models Built:
+
+Sigmoid activation function
+
+Dense neural network (feedforward)
+
+Binary classification
+
+Model evaluation (accuracy & loss visualization)
+
+Outcome: Learned and implemented Deep Learning workflows.
+
+Notebook: Open Notebook
+
+MISSION 03 — Machine Learning Mini Projects
+
+From data to decisions.
+
+Tools: Scikit-learn | Pandas | Matplotlib
+
+Models Implemented:
+
+Linear Regression
+
+Logistic Regression
+
+K-Means Clustering
+
+Decision Tree
+
+Outcome: Mastered ML pipelines from data preprocessing to evaluation.
+
+🧭 Scene 4 — The Network (Experience & Education)
+
+Futuristic timeline with glowing nodes and parallax animation.
+Each card expands slightly on hover.
+
+VaultofCodes — AI & Prompt Engineering Intern (Jun–Jul 2025)
+Optimized prompts, improved LLM accuracy, applied NLP methods.
+
+Oasis Infobyte — Data Science Intern (Sep–Oct 2025)
+Preprocessed data, built ML baselines, and explored model metrics.
+
+University of Lucknow — B.Tech CSE (AI) (Expected 2027)
+Courses: DSA, ML, NLP, Database Systems.
+
+Intellipaat × IIT Indore — AI & Data Science Program (In Progress)
+Deep Learning | Time Series | TensorFlow | Keras.
+
+🛰️ Scene 5 — The Command Center (Contact)
+
+Glassmorphic contact form styled like Iron Man’s holographic terminal.
+
+Text:
+
+“Let’s build something extraordinary together.”
+Form fields glow on hover/focus.
+Button: Send Transmission →
+
+Footer:
+
+“© 2025 Aditya Yadav — Built with curiosity, caffeine, and Stark energy.”
+
+⚡ Technical Instructions for Replit AI
+
+Generate a single-page web app using:
+
+Option A: Pure HTML + CSS + JS (no setup needed)
+
+Option B: React + TailwindCSS + Framer Motion (if user selects advanced mode)
+
+Include all 5 scenes and 3 project missions.
+
+Ensure animations are smooth and minimal (no heavy JS frameworks).
+
+Add responsive design for mobile.
+
+🧠 Extra Cinematic Touches
+
+Animated background grid or moving particles.
+
+Neon glow effects on scroll (CSS or Framer Motion).
+
+Typewriter effect for storytelling text.
+
+Scroll-triggered fade-ins for mission cards.
+
+🧩 Ending Tagline
+
+“Not just building AI — crafting the story behind it.”
+
+✅ Final Instruction for Replit AI
+
+Generate a complete, deployable portfolio website (HTML, CSS, JS, or React) implementing the above Iron Man–inspired design for Aditya Yadav.
+Include all text, sections, links, and styling exactly as described.
