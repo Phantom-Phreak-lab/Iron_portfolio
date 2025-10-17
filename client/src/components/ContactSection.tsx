@@ -6,6 +6,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Send } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
+import { useMutation } from '@tanstack/react-query';
+import { apiRequest } from '@/lib/queryClient';
 
 export default function ContactSection() {
   const { toast } = useToast();
@@ -15,14 +17,30 @@ export default function ContactSection() {
     message: '',
   });
 
+  const contactMutation = useMutation({
+    mutationFn: async (data: typeof formData) => {
+      const response = await apiRequest('POST', '/api/contact', data);
+      return await response.json();
+    },
+    onSuccess: () => {
+      toast({
+        title: 'Transmission Sent',
+        description: 'Your message has been received. I\'ll get back to you soon!',
+      });
+      setFormData({ name: '', email: '', message: '' });
+    },
+    onError: () => {
+      toast({
+        title: 'Transmission Failed',
+        description: 'Failed to send message. Please try again.',
+        variant: 'destructive',
+      });
+    },
+  });
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
-    toast({
-      title: 'Transmission Sent',
-      description: 'Your message has been received. I\'ll get back to you soon!',
-    });
-    setFormData({ name: '', email: '', message: '' });
+    contactMutation.mutate(formData);
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -116,11 +134,12 @@ export default function ContactSection() {
                 <Button
                   type="submit"
                   size="lg"
+                  disabled={contactMutation.isPending}
                   className="w-full font-orbitron text-base shadow-[0_0_20px_rgba(0,240,255,0.5)] hover:shadow-[0_0_30px_rgba(0,240,255,0.7)] transition-all"
                   data-testid="button-submit"
                 >
                   <Send className="mr-2 h-5 w-5" />
-                  Send Transmission
+                  {contactMutation.isPending ? 'Transmitting...' : 'Send Transmission'}
                 </Button>
               </form>
             </div>
